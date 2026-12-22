@@ -10,6 +10,7 @@ and asks you before anything risky lands.
 ![Python](https://img.shields.io/badge/python-3.14+-3776AB?logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-20.9+-339933?logo=nodedotjs&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/built%20with-LangGraph-304BFF)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/web%20UI-Next.js%2016-000000?logo=nextdotjs&logoColor=white)
 
 ![Patch Pilot in the terminal](docs/cli-banner.png)
@@ -129,7 +130,7 @@ You also need these accounts and keys:
 ### Install
 
 ```bash
-git clone https://github.com/<your-username>/patch-pilot.git
+git clone https://github.com/TzineF/patch-pilot.git
 cd patch-pilot
 uv sync
 cp .env.example .env      # Windows cmd: copy .env.example .env
