@@ -12,9 +12,7 @@ and asks you before anything risky lands.
 ![LangGraph](https://img.shields.io/badge/built%20with-LangGraph-304BFF)
 ![Next.js](https://img.shields.io/badge/web%20UI-Next.js%2016-000000?logo=nextdotjs&logoColor=white)
 
-`Issue → LLM Crew → Reviewer Agent → You → E2B Tests → Pull Request`
-
-![Patch Pilot web UI](docs/web-ui.png)
+![Patch Pilot in the terminal](docs/cli-banner.png)
 
 </div>
 
@@ -181,6 +179,14 @@ same terminal, labelled `api │` and `web │`. Press **Ctrl+C** to stop both.
 
 If a port is taken, the next free one is used and you're told which.
 The first run installs the web app's npm packages automatically.
+
+![Patch Pilot web UI: starting a run](docs/web-ui.png)
+
+*The start screen: paste an issue, choose the LLM provider and the review policy.*
+
+![Patch Pilot web UI: a finished run](docs/web-run.png)
+
+*A finished run: every pipeline step, the outcome, and tabs for the reviewer's verdicts, the changes, test results and activity.*
 
 In the web UI:
 
