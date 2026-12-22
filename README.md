@@ -13,7 +13,7 @@ and asks you before anything risky lands.
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/web%20UI-Next.js%2016-000000?logo=nextdotjs&logoColor=white)
 
-![Patch Pilot in the terminal](docs/cli-banner.png)
+![Patch Pilot: issue in, reviewed PR out](docs/banner.jpg)
 
 </div>
 
@@ -198,6 +198,8 @@ In the web UI:
    then confirm the pull request.
 
 ### Terminal (CLI)
+
+![Patch Pilot in the terminal](docs/cli-banner.png)
 
 ```bash
 python cli.py --issue https://github.com/<owner>/<repo>/issues/<number>
